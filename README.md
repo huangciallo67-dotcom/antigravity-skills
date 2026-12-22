@@ -1,5 +1,8 @@
 # Antigravity Skills — AI Agent 开发与发版门禁技能合集
 
+> 🛒 Also listed on Agensi (free): [Antigravity Dev Review & Release Gates](https://www.agensi.io/skills/antigravity-dev-review-release-gates)
+
+
 Reusable AI agent skills for **phased development, adversarial code review, and release preflight safety gates** — battle-tested in multi-agent workflows (Antigravity + Codex + independent reviewers).
 
 可复用的 AI Agent 技能合集：**分阶段开发、黑脸对抗审查、发版前安全收口**，来自多 Agent 协作实战沉淀。
